@@ -468,13 +468,14 @@ nav{
   align-items: center;
   justify-content: center;
   position: relative;
+  overflow: hidden;
 }
 
-.monogram{
-  font-family: var(--font-script);
-  font-size: 3.4rem;
-  font-weight: 700;
-  color: var(--gold-light);
+.photo-frame img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
 }
 
 .corner-bracket{
