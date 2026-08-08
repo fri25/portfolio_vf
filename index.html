@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YEMADJE Elfrida Melvine Fleur — Développeuse Full-Stack</title>
+<meta name="description" content="Portfolio de YEMADJE Elfrida Melvine Fleur, développeuse Web Fullstack freelance basée à Cotonou, Bénin — JavaScript, React, Node.js, Python, PHP, Laravel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================== HEADER / NAV ============================== -->
+  <header>
+    <nav aria-label="Navigation principale">
+      <div class="logo-group">
+        <a href="#hero" class="logo-script">Melvine</a>
+        <span class="logo-badge">DEV</span>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="#about" data-i18n="nav.about">À propos</a></li>
+        <li><a href="#services" data-i18n="nav.services">Services</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projets</a></li>
+        <li><a href="#blog" data-i18n="nav.blog">Blog</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" aria-label="Choix de la langue">
+          <button type="button" id="langFr" class="active" aria-pressed="true">FR</button>
+          <button type="button" id="langEn" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </nav>
+    <div class="benin-band" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- ============================== HERO ============================== -->
+    <section class="hero bg-dark" id="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Disponible pour missions</span>
+          </div>
+
+          <p class="hero-eyebrow" data-i18n="hero.greeting">Bonjour, je suis</p>
+
+          <h1 class="hero-name">
+            YEMADJE ELFRIDA<br>
+            <span class="gold-gradient">MELVINE FLEUR SEDJRO</span>
+          </h1>
+
+          <p class="hero-role" id="typewriter" aria-live="polite"></p>
+
+          <p class="hero-tagline" data-i18n="hero.tagline">Je transforme des idées en applications web modernes, fonctionnelles et intuitives — du front-end au back-end.</p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn--primary" data-i18n="hero.cta1">Voir mes projets</a>
+            <a href="#contact" class="btn btn--outline" data-i18n="hero.cta2">Me contacter</a>
+          </div>
+
+          <div class="hero-socials">
+            <a class="social-icon" href="https://github.com/fri25" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.93 3.2 9.11 7.63 10.59.56.1.76-.24.76-.54 0-.27-.01-1.16-.02-2.11-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.43-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.1 1.14.9-.25 1.86-.37 2.82-.38.96 0 1.92.13 2.82.38 2.15-1.45 3.1-1.14 3.1-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.28-2.6 5.22-5.08 5.5.4.35.75 1.03.75 2.08 0 1.5-.01 2.7-.01 3.07 0 .3.2.65.76.54A11.03 11.03 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z"/></svg>
+            </a>
+            <a class="social-icon" href="https://www.linkedin.com/in/elfridamelvinefleurs%C3%A8djro-yemadje/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+            </a>
+            <a class="social-icon" href="mailto:fridayemadje@gmail.com" aria-label="Envoyer un email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm19.4 2H2.6L12 12.4 21.4 6ZM3 17.5h18V7.9l-8.6 6.1a1 1 0 0 1-1.16 0L3 7.9v9.6Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <span class="corner-bracket corner-bracket--tl" aria-hidden="true"></span>
+            <span class="corner-bracket corner-bracket--br" aria-hidden="true"></span>
+            <span class="monogram" role="img" aria-label="Portrait de YEMADJE Elfrida Melvine Fleur">EMFSY</span>
+          </div>
+          <div class="floating-badge floating-badge--xp">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badgeXp">1+ an XP</span>
+          </div>
+          <div class="floating-badge floating-badge--projects">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badgeProjects">5+ Projets</span>
+          </div>
+          <div class="floating-badge floating-badge--stack">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Full-Stack</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================== À PROPOS + PARCOURS ============================== -->
+    <section id="about" class="bg-cream">
+      <div class="container">
+
+        <p class="section-label reveal">✦ <span data-i18n="about.label">À propos</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="about.title">Qui suis-je ?</h2>
+
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p data-i18n="about.p1">Je suis développeuse web Full Stack passionnée par la création de solutions numériques utiles, modernes et intuitives. J'aime transformer des idées en applications web fonctionnelles, en travaillant aussi bien sur le front-end que sur le back-end.</p>
+            <p data-i18n="about.p2">Curieuse et toujours en apprentissage, j'explore constamment de nouvelles technologies pour améliorer mes compétences et créer des expériences digitales qui ont réellement de l'impact.</p>
+
+            <ul class="info-list">
+              <li><b data-i18n="about.location">Localisation</b> <span>Bénin</span></li>
+              <li><b data-i18n="about.phone">Téléphone</b> <a href="tel:+2290157866959">+229 01 57 86 69 59</a></li>
+              <li><b data-i18n="about.email">Email</b> <a href="mailto:fridayemadje@gmail.com">fridayemadje@gmail.com</a></li>
+              <li><b>WhatsApp</b> <a href="https://wa.me/2290157866959" target="_blank" rel="noopener noreferrer">+229 01 57 86 69 59</a></li>
+            </ul>
+          </div>
+
+          <div class="about-skills reveal">
+            <h3 class="skills-title" style="font-family:var(--font-display);text-transform:uppercase;color:var(--terracotta);margin-bottom:1.2rem;letter-spacing:0.05em;" data-i18n="about.skillsTitle">Stack en un coup d'œil</h3>
+            <div class="skill-badges" style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+              <span class="stack-tags" style="font-size:0.85rem;padding:0.5rem 1rem;background:#fff;border:1px solid var(--border-cream);border-radius:999px;">JavaScript</span>
+              <span class="stack-tags" style="font-size:0.85rem;padding:0.5rem 1rem;background:#fff;border:1px solid var(--border-cream);border-radius:999px;">React</span>
+              <span class="stack-tags" style="font-size:0.85rem;padding:0.5rem 1rem;background:#fff;border:1px solid var(--border-cream);border-radius:999px;">Node.js</span>
+              <span class="stack-tags" style="font-size:0.85rem;padding:0.5rem 1rem;background:#fff;border:1px solid var(--border-cream);border-radius:999px;">Python</span>
+              <span class="stack-tags" style="font-size:0.85rem;padding:0.5rem 1rem;background:#fff;border:1px solid var(--border-cream);border-radius:999px;">PHP</span>
+              <span class="stack-tags" style="font-size:0.85rem;padding:0.5rem 1rem;background:#fff;border:1px solid var(--border-cream);border-radius:999px;">Laravel</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="section-label reveal">✦ <span data-i18n="timeline.label">Parcours</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="timeline.title">Expérience &amp; Formation</h2>
+
+        <div class="timeline">
+
+          <!-- 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2025</span>
+              <span class="timeline-type" data-i18n="tl.formation">Formation</span>
+              <h3 class="timeline-role" data-i18n="tl1.role">Licence en Système Informatique et Logiciel</h3>
+              <p class="timeline-org">ESGT</p>
+              <p class="timeline-desc" data-i18n="tl1.desc">Développement logiciel, bases de données, programmation, systèmes d'information, conception d'applications web et gestion de projets informatiques.</p>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M2 13h20"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2025</span>
+              <span class="timeline-type" data-i18n="tl.experience">Expérience</span>
+              <h3 class="timeline-role" data-i18n="tl2.role">Stagiaire — Social Geek</h3>
+              <p class="timeline-org">Xcutomer</p>
+              <p class="timeline-desc" data-i18n="tl2.desc">Stage professionnel en tant que Social Geek : gestion des pages et réseaux sociaux de l'entreprise.</p>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M2 13h20"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2025</span>
+              <span class="timeline-type" data-i18n="tl.experience">Expérience</span>
+              <h3 class="timeline-role" data-i18n="tl3.role">Stagiaire / Développeuse informatique</h3>
+              <p class="timeline-org">Ministère du Numérique et de la Digitalisation — Direction du Numérique</p>
+              <p class="timeline-desc" data-i18n="tl3.desc">Participation aux activités numériques de la direction ; développement et maintenance de solutions informatiques ; appui aux projets de digitalisation et traitement des données.</p>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M2 13h20"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2025 – 2026</span>
+              <span class="timeline-type" data-i18n="tl.experience">Expérience</span>
+              <h3 class="timeline-role" data-i18n="tl4.role">Développeuse Web / Co-fondatrice</h3>
+              <p class="timeline-org">Digi'Innova Bénin</p>
+              <p class="timeline-desc" data-i18n="tl4.desc">Conception et développement de plateformes web ; développement de fonctionnalités EdTech ; création d'outils pour l'employabilité (simulateur d'entretien, générateur de CV) ; intégration de solutions basées sur l'IA ; participation à la conception technique des projets.</p>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2026</span>
+              <span class="timeline-type" data-i18n="tl.formation">Formation</span>
+              <h3 class="timeline-role" data-i18n="tl5.role">Programme ISHEERO × DataCamp</h3>
+              <p class="timeline-org">ISHEERO / DataCamp</p>
+              <p class="timeline-desc" data-i18n="tl5.desc">Formation orientée Data Science, analyse de données, programmation et développement de compétences en science des données.</p>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M2 13h20"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2026</span>
+              <span class="timeline-type" data-i18n="tl.experience">Expérience</span>
+              <h3 class="timeline-role" data-i18n="tl6.role">Stagiaire — Laboratoire IA (CAEB)</h3>
+              <p class="timeline-org">Benin Excellence — Laboratoire IA</p>
+              <p class="timeline-desc" data-i18n="tl6.desc">Numérisation de documents manuscrits ; traitement et structuration de données ; participation à des travaux liés à la reconnaissance d'écriture manuscrite par intelligence artificielle.</p>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M2 13h20"/></svg>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-period">2026</span>
+              <span class="timeline-type" data-i18n="tl.experience">Expérience</span>
+              <h3 class="timeline-role" data-i18n="tl7.role">Développeuse Web</h3>
+              <p class="timeline-org" data-i18n="tl7.org">Projets personnels / Freelance</p>
+              <p class="timeline-desc" data-i18n="tl7.desc">Conception de sites et applications web ; développement frontend et backend ; bases de données ; APIs ; authentification ; intégration de fonctionnalités dynamiques et responsives.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== STACK TECHNIQUE ============================== -->
+    <section id="stack" class="bg-dark">
+      <div class="container">
+        <p class="section-label reveal">✦ <span data-i18n="stack.label">Compétences</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="stack.title">Stack technique</h2>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m9 8-2 2 2 2M15 8l2 2-2 2"/></svg>
+            </div>
+            <h3 data-i18n="stack.languages">Langages</h3>
+            <div class="stack-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>PHP</span><span>SQL</span>
+            </div>
+          </div>
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3a2 2 0 1 1 4 0h3a1 1 0 0 1 1 1v3a2 2 0 1 0 0 4v3a1 1 0 0 1-1 1h-3a2 2 0 1 0-4 0H4a1 1 0 0 1-1-1v-3a2 2 0 1 1 0-4V8a1 1 0 0 1 1-1Z"/></svg>
+            </div>
+            <h3 data-i18n="stack.frameworks">Frameworks &amp; CMS</h3>
+            <div class="stack-tags">
+              <span>React</span><span>Node.js</span><span>Laravel</span><span>FastAPI</span><span>Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 0-20 8 8 0 0 1 8 8c0 2-1 3-3 3h-2a2 2 0 0 0-2 2c0 1 .5 1.5.5 2.5S13 22 12 22Z"/><circle cx="7" cy="10" r="1"/><circle cx="11" cy="6.5" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="17.5" cy="13" r="1"/></svg>
+            </div>
+            <h3 data-i18n="stack.design">Design</h3>
+            <div class="stack-tags">
+              <span data-i18n="stack.design1">UI/UX Design</span><span data-i18n="stack.design2">Responsive Design</span><span data-i18n="stack.design3">Accessibilité Web</span>
+            </div>
+          </div>
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 13v-2Z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+            </div>
+            <h3 data-i18n="stack.marketing">Marketing</h3>
+            <div class="stack-tags">
+              <span data-i18n="stack.marketing1">Community Management</span><span data-i18n="stack.marketing2">Réseaux Sociaux</span><span data-i18n="stack.marketing3">Gestion de contenu</span>
+            </div>
+          </div>
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+            </div>
+            <h3 data-i18n="stack.ai">Intelligence Artificielle</h3>
+            <div class="stack-tags">
+              <span>Computer Vision</span><span>OCR</span><span data-i18n="stack.ai1">Traitement d'image</span><span data-i18n="stack.ai2">Data Science</span>
+            </div>
+          </div>
+          <div class="stack-card reveal">
+            <div class="stack-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L2 19v3h3l7.3-7.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2-2 2.5-2.5Z"/></svg>
+            </div>
+            <h3 data-i18n="stack.other">Autres</h3>
+            <div class="stack-tags">
+              <span>Git &amp; GitHub</span><span>MySQL</span><span data-i18n="stack.other1">Gestion de projet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SERVICES ============================== -->
+    <section id="services" class="bg-cream">
+      <div class="container">
+        <p class="section-label reveal">✦ <span data-i18n="services.label">Ce que je fais</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="services.title">Services</h2>
+
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg>
+            </div>
+            <h3 data-i18n="s1.title">Développement Web Full-Stack</h3>
+            <p data-i18n="s1.desc">Conception et développement d'applications web sur mesure, du front-end au back-end.</p>
+            <a href="#contact" class="service-link" data-i18n="services.more">En savoir plus →</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.5 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 2-1.6L21 8H6"/></svg>
+            </div>
+            <h3 data-i18n="s2.title">Plateformes E-commerce</h3>
+            <p data-i18n="s2.desc">Boutiques en ligne complètes : catalogue, commandes, paiement en ligne et administration.</p>
+            <a href="#contact" class="service-link" data-i18n="services.more">En savoir plus →</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+            </div>
+            <h3 data-i18n="s3.title">Intégration IA &amp; OCR</h3>
+            <p data-i18n="s3.desc">Traitement d'image, reconnaissance de texte manuscrit et automatisation intelligente.</p>
+            <a href="#contact" class="service-link" data-i18n="services.more">En savoir plus →</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/><path d="M22 10v6"/></svg>
+            </div>
+            <h3 data-i18n="s4.title">Solutions EdTech</h3>
+            <p data-i18n="s4.desc">Outils numériques pour l'employabilité et la formation : CV, simulateurs, plateformes d'apprentissage.</p>
+            <a href="#contact" class="service-link" data-i18n="services.more">En savoir plus →</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L2 19v3h3l7.3-7.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2-2 2.5-2.5Z"/></svg>
+            </div>
+            <h3 data-i18n="s5.title">Maintenance &amp; Support</h3>
+            <p data-i18n="s5.desc">Suivi, corrections et évolutions de vos applications existantes.</p>
+            <a href="#contact" class="service-link" data-i18n="services.more">En savoir plus →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJETS ============================== -->
+    <section id="projects" class="bg-dark">
+      <div class="container">
+        <p class="section-label reveal">✦ <span data-i18n="projects.label">Réalisations</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="projects.title">Projets</h2>
+
+        <div class="projects-grid">
+
+          <!-- Projet 1 -->
+          <article class="project-card reveal">
+            <p class="project-type" data-i18n="p1.type">E-commerce / Produits numériques</p>
+            <h3>Channel Market</h3>
+            <p data-i18n="p1.desc">Plateforme e-commerce dédiée à la vente de produits et services numériques, conçue pour offrir une expérience d'achat simple, moderne et intuitive : présentation des produits, gestion des commandes, paiement en ligne et administration des contenus, avec une interface responsive.</p>
+            <p class="project-role"><b data-i18n="role">Rôle :</b> <span data-i18n="p1.role">Développeuse Full Stack</span></p>
+            <div class="tech-tags">
+              <span>Laravel</span><span>PHP</span><span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://channelmarket.net/" aria-disabled="true" data-i18n="soon">Voir la démo</a>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="project-card reveal">
+            <p class="project-type" data-i18n="p2.type">EdTech / Employabilité / Entrepreneuriat</p>
+            <h3>Digi'Innova Bénin</h3>
+            <p data-i18n="p2.desc">Plateforme EdTech dédiée au développement des compétences numériques, à l'employabilité et à l'entrepreneuriat des jeunes, avec des fonctionnalités comme la génération de CV, la vérification de candidatures et un simulateur d'entretien.</p>
+            <p class="project-role"><b data-i18n="role">Rôle :</b> <span data-i18n="p2.role">Co-fondatrice &amp; Développeuse Full Stack</span></p>
+            <div class="tech-tags">
+              <span>PHP</span><span>Laravel</span><span>MySQL</span><span>Tailwind CSS</span><span>Python</span><span>FastAPI</span>
+            </div>
+            <div class="project-links">
+              <a href="https://digiinnovabenin.com/" aria-disabled="true" data-i18n="soon">Voir la démo</a>
+            </div>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="project-card reveal">
+            <p class="project-type" data-i18n="p3.type">Intelligence Artificielle / Computer Vision / OCR</p>
+            <h3 data-i18n="p3.title">Reconnaissance d'écriture manuscrite par IA</h3>
+            <p data-i18n="p3.desc">Projet d'IA dédié à la reconnaissance et à la numérisation de textes manuscrits, permettant d'analyser des images d'écriture manuscrite pour en extraire automatiquement le contenu sous forme de texte numérique : traitement d'images, reconnaissance de caractères et exploitation des données extraites.</p>
+            <p class="project-role"><b data-i18n="role">Rôle :</b> <span data-i18n="p3.role">Développeuse &amp; chercheuse</span></p>
+            <div class="tech-tags">
+              <span>Python</span><span>Computer Vision</span><span>OCR</span>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-disabled="true" data-i18n="soon">Démo bientôt disponible</a>
+            </div>
+          </article>
+
+          <!-- Projet 4 -->
+          <article class="project-card reveal">
+            <p class="project-type" data-i18n="p4.type">E-commerce</p>
+            <h3>Logic Hub</h3>
+            <p data-i18n="p4.desc">Site e-commerce complet proposant la vente de produits en ligne avec une interface claire et une navigation fluide.</p>
+            <p class="project-role"><b data-i18n="role">Rôle :</b> <span data-i18n="p4.role">Développeuse Full Stack</span></p>
+            <div class="tech-tags">
+              <span data-i18n="web">Web</span><span>E-commerce</span>
+            </div>
+            <div class="project-links">
+              <a href="https://logichub.infinityfreeapp.com" target="_blank" rel="noopener noreferrer" data-i18n="demo">Voir la démo ↗</a>
+            </div>
+          </article>
+
+          <!-- Projet 5 -->
+          <article class="project-card reveal">
+            <p class="project-type" data-i18n="p5.type">Application web</p>
+            <h3>Bible d'Manuel</h3>
+            <p data-i18n="p5.desc">Application web permettant la lecture et la consultation de contenus bibliques dans une interface simple et accessible.</p>
+            <p class="project-role"><b data-i18n="role">Rôle :</b> <span data-i18n="p5.role">Développeuse Full Stack</span></p>
+            <div class="tech-tags">
+              <span>JavaScript</span><span data-i18n="web">Web</span>
+            </div>
+            <div class="project-links">
+              <a href="https://bibledmanuel.netlify.app/" target="_blank" rel="noopener noreferrer" data-i18n="demo">Voir la démo ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== BLOG (teaser) ============================== -->
+    <section id="blog" class="bg-cream">
+      <div class="container">
+        <p class="section-label reveal">✦ <span data-i18n="blog.label">Blog</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="blog.title">Articles &amp; ressources</h2>
+
+        <div class="blog-teaser reveal">
+          <span class="blog-badge" data-i18n="blog.badge">Bientôt disponible</span>
+          <p data-i18n="blog.text">De nouveaux articles arrivent bientôt. En attendant, suivez mon parcours sur GitHub et LinkedIn.</p>
+          <div class="hero-socials">
+            <a class="social-icon" href="https://github.com/fri25" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.93 3.2 9.11 7.63 10.59.56.1.76-.24.76-.54 0-.27-.01-1.16-.02-2.11-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.43-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.1 1.14.9-.25 1.86-.37 2.82-.38.96 0 1.92.13 2.82.38 2.15-1.45 3.1-1.14 3.1-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.28-2.6 5.22-5.08 5.5.4.35.75 1.03.75 2.08 0 1.5-.01 2.7-.01 3.07 0 .3.2.65.76.54A11.03 11.03 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z"/></svg>
+            </a>
+            <a class="social-icon" href="https://www.linkedin.com/in/elfridamelvinefleurs%C3%A8djro-yemadje/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section id="contact" class="contact bg-dark">
+      <div class="container">
+        <p class="section-label reveal">✦ <span data-i18n="contact.label">Contact</span> ✦</p>
+        <h2 class="section-title reveal" data-i18n="contact.title">Travaillons ensemble</h2>
+        <p class="contact-lead reveal" data-i18n="contact.lead">Une idée de projet, une opportunité ou simplement envie d'échanger ? N'hésitez pas à me contacter.</p>
+
+        <a class="contact-email reveal" href="mailto:fridayemadje@gmail.com">fridayemadje@gmail.com</a>
+
+        <div class="hero-socials reveal" style="justify-content:center;">
+          <a class="social-icon" href="https://github.com/fri25" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.93 3.2 9.11 7.63 10.59.56.1.76-.24.76-.54 0-.27-.01-1.16-.02-2.11-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.47-.28-5.07-1.24-5.07-5.51 0-1.22.43-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.1 1.14.9-.25 1.86-.37 2.82-.38.96 0 1.92.13 2.82.38 2.15-1.45 3.1-1.14 3.1-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.77 1.15 2.99 0 4.28-2.6 5.22-5.08 5.5.4.35.75 1.03.75 2.08 0 1.5-.01 2.7-.01 3.07 0 .3.2.65.76.54A11.03 11.03 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z"/></svg>
+          </a>
+          <a class="social-icon" href="https://www.linkedin.com/in/elfridamelvinefleurs%C3%A8djro-yemadje/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>
+          </a>
+          <a class="social-icon" href="https://wa.me/2290157866959" target="_blank" rel="noopener noreferrer" aria-label="Discuter sur WhatsApp">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.35.66 4.55 1.8 6.43L4 29l7.72-1.75a12.9 12.9 0 0 0 4.3.73h.01c6.62 0 12.02-5.4 12.02-12.02C28.05 8.4 22.65 3 16.02 3Zm7.05 17.1c-.3.83-1.66 1.58-2.3 1.68-.6.1-1.35.14-2.18-.14-.5-.16-1.15-.37-1.97-.72-3.47-1.5-5.73-4.98-5.9-5.21-.17-.23-1.4-1.86-1.4-3.55 0-1.68.88-2.5 1.2-2.85.3-.34.66-.43.88-.43.22 0 .44 0 .63.01.2.01.47-.08.74.56.3.7 1 2.42 1.08 2.6.09.17.14.38.03.6-.1.23-.16.37-.32.57-.16.2-.34.44-.48.6-.16.17-.33.35-.14.68.19.34.85 1.4 1.83 2.27 1.26 1.12 2.32 1.47 2.66 1.63.34.17.53.14.73-.08.2-.23.85-.99 1.08-1.33.23-.34.46-.28.77-.17.31.11 1.98.93 2.32 1.1.34.17.56.26.64.4.08.15.08.83-.22 1.65Z"/></svg>
+          </a>
+        </div>
+
+        <p class="contact-phone reveal">
+          <span data-i18n="about.phone">Téléphone</span> :
+          <a href="tel:+2290157866959">+229 01 57 86 69 59</a>
+          &nbsp;•&nbsp;
+          <a href="https://wa.me/2290157866959" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="bg-dark">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="logo-group" style="margin-bottom:1.1rem;">
+          <span class="logo-script">Elfrida</span>
+          <span class="logo-badge">DEV</span>
+        </div>
+        <p data-i18n="footer.bio">Développeuse Web Fullstack Freelance basée à Cotonou, Bénin. Disponible pour missions en Afrique &amp; à l'international.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.links">Liens rapides</h4>
+        <div class="footer-links">
+          <a href="#hero" data-i18n="nav.home">Accueil</a>
+          <a href="#about" data-i18n="nav.about">À propos</a>
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#projects" data-i18n="nav.projects">Projets</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer.contact">Contact</h4>
+        <div class="footer-contact-list">
+          <a href="mailto:fridayemadje@gmail.com">fridayemadje@gmail.com</a>
+          <a href="tel:+2290157866959">+229 01 57 86 69 59</a>
+          <a href="https://wa.me/2290157866959" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <span>Cotonou, Bénin</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="benin-flag-wrap" aria-hidden="true">
+        <svg class="benin-flag" viewBox="0 0 30 20">
+          <rect width="30" height="20" fill="var(--flag-red)"/>
+          <rect width="30" height="10" fill="var(--gold)"/>
+          <rect width="12" height="20" fill="var(--flag-green)"/>
+        </svg>
+      </div>
+      <p class="signature-label" data-i18n="footer.signedBy">Signée avec passion par</p>
+      <p class="signature">Elfrida Yemadje</p>
+      <p class="footer-copy">&copy; <span id="year"></span> YEMADJE Elfrida Melvine Fleur — <span>Cotonou, Bénin</span></p>
+    </div>
+  </footer>
+
+  <!-- ============================== WHATSAPP FLOTTANT ============================== -->
+  <a class="whatsapp-float" href="https://wa.me/2290157866959" target="_blank" rel="noopener noreferrer" aria-label="Discuter sur WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.35.66 4.55 1.8 6.43L4 29l7.72-1.75a12.9 12.9 0 0 0 4.3.73h.01c6.62 0 12.02-5.4 12.02-12.02C28.05 8.4 22.65 3 16.02 3Zm7.05 17.1c-.3.83-1.66 1.58-2.3 1.68-.6.1-1.35.14-2.18-.14-.5-.16-1.15-.37-1.97-.72-3.47-1.5-5.73-4.98-5.9-5.21-.17-.23-1.4-1.86-1.4-3.55 0-1.68.88-2.5 1.2-2.85.3-.34.66-.43.88-.43.22 0 .44 0 .63.01.2.01.47-.08.74.56.3.7 1 2.42 1.08 2.6.09.17.14.38.03.6-.1.23-.16.37-.32.57-.16.2-.34.44-.48.6-.16.17-.33.35-.14.68.19.34.85 1.4 1.83 2.27 1.26 1.12 2.32 1.47 2.66 1.63.34.17.53.14.73-.08.2-.23.85-.99 1.08-1.33.23-.34.46-.28.77-.17.31.11 1.98.93 2.32 1.1.34.17.56.26.64.4.08.15.08.83-.22 1.65Z"/></svg>
+  </a>
+
+  <script>
+    // ==========================================================
+    // Dictionnaire de traduction FR / EN
+    // ==========================================================
+    const translations = {
+      "nav.home": { fr: "Accueil", en: "Home" },
+      "nav.about": { fr: "À propos", en: "About" },
+      "nav.services": { fr: "Services", en: "Services" },
+      "nav.projects": { fr: "Projets", en: "Projects" },
+      "nav.blog": { fr: "Blog", en: "Blog" },
+      "nav.contact": { fr: "Contact", en: "Contact" },
+      "nav.hire": { fr: "Recruter", en: "Hire me" },
+
+      "hero.badge": { fr: "Disponible pour missions", en: "Available for projects" },
+      "hero.greeting": { fr: "Bonjour, je suis", en: "Hello, I'm" },
+      "hero.tagline": { fr: "Je transforme des idées en applications web modernes, fonctionnelles et intuitives — du front-end au back-end.", en: "I turn ideas into modern, functional and intuitive web applications — from front-end to back-end." },
+      "hero.cta1": { fr: "Voir mes projets", en: "View my projects" },
+      "hero.cta2": { fr: "Me contacter", en: "Contact me" },
+      "hero.badgeXp": { fr: "1+ an XP", en: "1+ Year XP" },
+      "hero.badgeProjects": { fr: "5+ Projets", en: "5+ Projects" },
+
+      "about.label": { fr: "À propos", en: "About" },
+      "about.title": { fr: "Qui suis-je ?", en: "Who am I?" },
+      "about.p1": { fr: "Je suis développeuse web Full Stack passionnée par la création de solutions numériques utiles, modernes et intuitives. J'aime transformer des idées en applications web fonctionnelles, en travaillant aussi bien sur le front-end que sur le back-end.", en: "I'm a Full Stack web developer passionate about creating useful, modern and intuitive digital solutions. I love turning ideas into functional web applications, working on both the front-end and back-end." },
+      "about.p2": { fr: "Curieuse et toujours en apprentissage, j'explore constamment de nouvelles technologies pour améliorer mes compétences et créer des expériences digitales qui ont réellement de l'impact.", en: "Curious and always learning, I constantly explore new technologies to improve my skills and build digital experiences that truly make an impact." },
+      "about.location": { fr: "Localisation", en: "Location" },
+      "about.phone": { fr: "Téléphone", en: "Phone" },
+      "about.email": { fr: "Email", en: "Email" },
+      "about.skillsTitle": { fr: "Stack en un coup d'œil", en: "Stack at a glance" },
+
+      "timeline.label": { fr: "Parcours", en: "Journey" },
+      "timeline.title": { fr: "Expérience & Formation", en: "Experience & Education" },
+      "tl.formation": { fr: "Formation", en: "Education" },
+      "tl.experience": { fr: "Expérience", en: "Experience" },
+
+      "tl1.role": { fr: "Licence en Système Informatique et Logiciel", en: "Bachelor's in Computer Systems & Software Engineering" },
+      "tl1.desc": { fr: "Développement logiciel, bases de données, programmation, systèmes d'information, conception d'applications web et gestion de projets informatiques.", en: "Software development, databases, programming, information systems, web application design and IT project management." },
+
+      "tl2.role": { fr: "Stagiaire — Social Geek", en: "Intern — Social Geek" },
+      "tl2.desc": { fr: "Stage professionnel en tant que Social Geek : gestion des pages et réseaux sociaux de l'entreprise.", en: "Professional internship as a Social Geek: management of the company's social media pages and channels." },
+
+      "tl3.role": { fr: "Stagiaire / Développeuse informatique", en: "Intern / IT Developer" },
+      "tl3.desc": { fr: "Participation aux activités numériques de la direction ; développement et maintenance de solutions informatiques ; appui aux projets de digitalisation et traitement des données.", en: "Involved in the department's digital activities; development and maintenance of IT solutions; support for digitalization projects and data processing." },
+
+      "tl4.role": { fr: "Développeuse Web / Co-fondatrice", en: "Web Developer / Co-founder" },
+      "tl4.desc": { fr: "Conception et développement de plateformes web ; développement de fonctionnalités EdTech ; création d'outils pour l'employabilité (simulateur d'entretien, générateur de CV) ; intégration de solutions basées sur l'IA ; participation à la conception technique des projets.", en: "Design and development of web platforms; building EdTech features; creating employability tools (interview simulator, CV generator); integrating AI-based solutions; involved in the technical design of the projects." },
+
+      "tl5.role": { fr: "Programme ISHEERO × DataCamp", en: "ISHEERO × DataCamp Program" },
+      "tl5.desc": { fr: "Formation orientée Data Science, analyse de données, programmation et développement de compétences en science des données.", en: "Data Science-focused training: data analysis, programming and skill-building in data science." },
+
+      "tl6.role": { fr: "Stagiaire — Laboratoire IA (CAEB)", en: "Intern — AI Lab (CAEB)" },
+      "tl6.desc": { fr: "Numérisation de documents manuscrits ; traitement et structuration de données ; participation à des travaux liés à la reconnaissance d'écriture manuscrite par intelligence artificielle.", en: "Digitization of handwritten documents; data processing and structuring; contributed to work on AI-based handwriting recognition." },
+
+      "tl7.role": { fr: "Développeuse Web", en: "Web Developer" },
+      "tl7.org": { fr: "Projets personnels / Freelance", en: "Personal projects / Freelance" },
+      "tl7.desc": { fr: "Conception de sites et applications web ; développement frontend et backend ; bases de données ; APIs ; authentification ; intégration de fonctionnalités dynamiques et responsives.", en: "Design of websites and web applications; frontend and backend development; databases; APIs; authentication; integration of dynamic and responsive features." },
+
+      "stack.label": { fr: "Compétences", en: "Skills" },
+      "stack.title": { fr: "Stack technique", en: "Tech Stack" },
+      "stack.languages": { fr: "Langages", en: "Languages" },
+      "stack.frameworks": { fr: "Frameworks & CMS", en: "Frameworks & CMS" },
+      "stack.design": { fr: "Design", en: "Design" },
+      "stack.design1": { fr: "UI/UX Design", en: "UI/UX Design" },
+      "stack.design2": { fr: "Responsive Design", en: "Responsive Design" },
+      "stack.design3": { fr: "Accessibilité Web", en: "Web Accessibility" },
+      "stack.marketing": { fr: "Marketing", en: "Marketing" },
+      "stack.marketing1": { fr: "Community Management", en: "Community Management" },
+      "stack.marketing2": { fr: "Réseaux Sociaux", en: "Social Media" },
+      "stack.marketing3": { fr: "Gestion de contenu", en: "Content Management" },
+      "stack.ai": { fr: "Intelligence Artificielle", en: "Artificial Intelligence" },
+      "stack.ai1": { fr: "Traitement d'image", en: "Image Processing" },
+      "stack.ai2": { fr: "Data Science", en: "Data Science" },
+      "stack.other": { fr: "Autres", en: "Other" },
+      "stack.other1": { fr: "Gestion de projet", en: "Project Management" },
+
+      "services.label": { fr: "Ce que je fais", en: "What I do" },
+      "services.title": { fr: "Services", en: "Services" },
+      "services.more": { fr: "En savoir plus →", en: "Learn more →" },
+      "s1.title": { fr: "Développement Web Full-Stack", en: "Full-Stack Web Development" },
+      "s1.desc": { fr: "Conception et développement d'applications web sur mesure, du front-end au back-end.", en: "Design and development of custom web applications, from front-end to back-end." },
+      "s2.title": { fr: "Plateformes E-commerce", en: "E-commerce Platforms" },
+      "s2.desc": { fr: "Boutiques en ligne complètes : catalogue, commandes, paiement en ligne et administration.", en: "Complete online stores: catalog, orders, online payment and content administration." },
+      "s3.title": { fr: "Intégration IA & OCR", en: "AI & OCR Integration" },
+      "s3.desc": { fr: "Traitement d'image, reconnaissance de texte manuscrit et automatisation intelligente.", en: "Image processing, handwriting recognition and smart automation." },
+      "s4.title": { fr: "Solutions EdTech", en: "EdTech Solutions" },
+      "s4.desc": { fr: "Outils numériques pour l'employabilité et la formation : CV, simulateurs, plateformes d'apprentissage.", en: "Digital tools for employability and training: CVs, simulators, learning platforms." },
+      "s5.title": { fr: "Maintenance & Support", en: "Maintenance & Support" },
+      "s5.desc": { fr: "Suivi, corrections et évolutions de vos applications existantes.", en: "Monitoring, fixes and continuous improvement of your existing applications." },
+
+      "projects.label": { fr: "Réalisations", en: "Portfolio" },
+      "projects.title": { fr: "Projets", en: "Projects" },
+      "role": { fr: "Rôle :", en: "Role:" },
+      "soon": { fr: "Démo bientôt disponible", en: "Demo coming soon" },
+      "demo": { fr: "Voir la démo ↗", en: "View demo ↗" },
+      "web": { fr: "Web", en: "Web" },
+
+      "p1.type": { fr: "E-commerce / Produits numériques", en: "E-commerce / Digital Products" },
+      "p1.desc": { fr: "Plateforme e-commerce dédiée à la vente de produits et services numériques, conçue pour offrir une expérience d'achat simple, moderne et intuitive : présentation des produits, gestion des commandes, paiement en ligne et administration des contenus, avec une interface responsive.", en: "Channel Market is an e-commerce platform dedicated to selling digital products and services, built to deliver a simple, modern and intuitive shopping experience: product listings, order management, online payment and content administration, with a responsive interface." },
+      "p1.role": { fr: "Développeuse Full Stack", en: "Full Stack Developer" },
+
+      "p2.type": { fr: "EdTech / Employabilité / Entrepreneuriat", en: "EdTech / Employability / Entrepreneurship" },
+      "p2.desc": { fr: "Plateforme EdTech dédiée au développement des compétences numériques, à l'employabilité et à l'entrepreneuriat des jeunes, avec des fonctionnalités comme la génération de CV, la vérification de candidatures et un simulateur d'entretien.", en: "Digi'Innova is an EdTech platform dedicated to digital skills development, employability and youth entrepreneurship, featuring tools like CV generation, application verification and an interview simulator." },
+      "p2.role": { fr: "Co-fondatrice & Développeuse Full Stack", en: "Co-founder & Full Stack Developer" },
+
+      "p3.type": { fr: "Intelligence Artificielle / Computer Vision / OCR", en: "Artificial Intelligence / Computer Vision / OCR" },
+      "p3.title": { fr: "Reconnaissance d'écriture manuscrite par IA", en: "AI-Based Handwriting Recognition" },
+      "p3.desc": { fr: "Projet d'IA dédié à la reconnaissance et à la numérisation de textes manuscrits, permettant d'analyser des images d'écriture manuscrite pour en extraire automatiquement le contenu sous forme de texte numérique : traitement d'images, reconnaissance de caractères et exploitation des données extraites.", en: "An AI project dedicated to recognizing and digitizing handwritten text, enabling automatic extraction of content from handwriting images: image processing, character recognition and data exploitation." },
+      "p3.role": { fr: "Développeuse & chercheuse", en: "Developer & Researcher" },
+
+      "p4.type": { fr: "E-commerce", en: "E-commerce" },
+      "p4.desc": { fr: "Site e-commerce complet proposant la vente de produits en ligne avec une interface claire et une navigation fluide.", en: "A full e-commerce website offering online product sales with a clear interface and smooth navigation." },
+      "p4.role": { fr: "Développeuse Full Stack", en: "Full Stack Developer" },
+
+      "p5.type": { fr: "Application web", en: "Web Application" },
+      "p5.desc": { fr: "Application web permettant la lecture et la consultation de contenus bibliques dans une interface simple et accessible.", en: "A web application for reading and browsing biblical content through a simple, accessible interface." },
+      "p5.role": { fr: "Développeuse Full Stack", en: "Full Stack Developer" },
+
+      "blog.label": { fr: "Blog", en: "Blog" },
+      "blog.title": { fr: "Articles & ressources", en: "Articles & Resources" },
+      "blog.badge": { fr: "Bientôt disponible", en: "Coming soon" },
+      "blog.text": { fr: "De nouveaux articles arrivent bientôt. En attendant, suivez mon parcours sur GitHub et LinkedIn.", en: "New articles are coming soon. In the meantime, follow my journey on GitHub and LinkedIn." },
+
+      "contact.label": { fr: "Contact", en: "Contact" },
+      "contact.title": { fr: "Travaillons ensemble", en: "Let's work together" },
+      "contact.lead": { fr: "Une idée de projet, une opportunité ou simplement envie d'échanger ? N'hésitez pas à me contacter.", en: "A project idea, an opportunity, or just want to chat? Feel free to reach out." },
+
+      "footer.bio": { fr: "Développeuse Web Fullstack Freelance basée à Cotonou, Bénin. Disponible pour missions en Afrique & à l'international.", en: "Freelance Fullstack Web Developer based in Cotonou, Benin. Available for projects across Africa & internationally." },
+      "footer.links": { fr: "Liens rapides", en: "Quick Links" },
+      "footer.contact": { fr: "Contact", en: "Contact" },
+      "footer.signedBy": { fr: "Signée avec passion par", en: "Signed with passion by" }
+    };
+
+    let currentLang = "fr";
+
+    function applyTranslations(lang){
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        const entry = translations[key];
+        if (entry && entry[lang]) el.textContent = entry[lang];
+      });
+      document.documentElement.lang = lang;
+    }
+
+    const langFrBtn = document.getElementById("langFr");
+    const langEnBtn = document.getElementById("langEn");
+
+    langFrBtn.addEventListener("click", () => {
+      currentLang = "fr";
+      applyTranslations("fr");
+      langFrBtn.classList.add("active");
+      langFrBtn.setAttribute("aria-pressed", "true");
+      langEnBtn.classList.remove("active");
+      langEnBtn.setAttribute("aria-pressed", "false");
+      restartTypewriter();
+    });
+
+    langEnBtn.addEventListener("click", () => {
+      currentLang = "en";
+      applyTranslations("en");
+      langEnBtn.classList.add("active");
+      langEnBtn.setAttribute("aria-pressed", "true");
+      langFrBtn.classList.remove("active");
+      langFrBtn.setAttribute("aria-pressed", "false");
+      restartTypewriter();
+    });
+
+    // ==========================================================
+    // Effet machine à écrire sur le rôle du hero
+    // ==========================================================
+    const rolePhrases = {
+      fr: ["Développeuse Web Fullstack.", "Intégratrice de solutions IA.", "Freelance basée à Cotonou, Bénin."],
+      en: ["Fullstack Web Developer.", "AI Solutions Integrator.", "Freelancer based in Cotonou, Benin."]
+    };
+
+    const typewriterEl = document.getElementById("typewriter");
+    let twPhraseIndex = 0, twCharIndex = 0, twDeleting = false, twTimeoutId = null;
+
+    function typewriterTick(){
+      const phrases = rolePhrases[currentLang];
+      const phrase = phrases[twPhraseIndex % phrases.length];
+
+      if (!twDeleting){
+        twCharIndex++;
+        typewriterEl.innerHTML = phrase.slice(0, twCharIndex) + '<span class="cursor">&nbsp;</span>';
+        if (twCharIndex === phrase.length){
+          twDeleting = true;
+          twTimeoutId = setTimeout(typewriterTick, 1800);
+          return;
+        }
+      } else {
+        twCharIndex--;
+        typewriterEl.innerHTML = phrase.slice(0, twCharIndex) + '<span class="cursor">&nbsp;</span>';
+        if (twCharIndex === 0){
+          twDeleting = false;
+          twPhraseIndex++;
+        }
+      }
+      twTimeoutId = setTimeout(typewriterTick, twDeleting ? 35 : 65);
+    }
+
+    function restartTypewriter(){
+      clearTimeout(twTimeoutId);
+      twCharIndex = 0;
+      twDeleting = false;
+      typewriterTick();
+    }
+
+    restartTypewriter();
+
+    // ==========================================================
+    // Année dynamique dans le footer
+    // ==========================================================
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ==========================================================
+    // Menu mobile : ouverture / fermeture
+    // ==========================================================
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ==========================================================
+    // Animations d'apparition au scroll (IntersectionObserver)
+    // ==========================================================
+    const revealEls = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    // ==========================================================
+    // Scrollspy : surligne le lien de nav de la section active
+    // ==========================================================
+    const navLinks = document.querySelectorAll('.nav-menu a');
+
+    const spyObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+
+    document.querySelectorAll('main section[id]').forEach(sec => spyObserver.observe(sec));
+  </script>
+
+</body>
+</html>
